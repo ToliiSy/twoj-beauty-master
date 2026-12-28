@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://toliisy.github.io/twoj-beauty-master/sitemap.xml
